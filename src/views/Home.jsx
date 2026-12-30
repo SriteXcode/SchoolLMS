@@ -1097,7 +1097,17 @@ const Home = ({ initialCarousel = [] }) => {
 
       {/* Footer */}
       <footer className="mt-auto bg-[#0A4A8F] text-white/80 py-5 px-6 text-center text-[12px] border-t-4 border-[#F2A900]">
-        © 2026 EduManage School Management System • All Rights Reserved
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+          <span>© 2026 EduManage School Management System • All Rights Reserved</span>
+          <div className="flex items-center gap-4">
+            <Link to="/privacy-policy" className="hover:text-white transition">
+              Privacy Policy
+            </Link>
+            <Link to="/data-deletion" className="hover:text-white transition">
+              Data Deletion
+            </Link>
+          </div>
+        </div>
       </footer>
     </div>
   );

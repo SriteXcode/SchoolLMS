@@ -8,6 +8,7 @@ import './models/carouselSchema';
 import './models/classSchema';
 import './models/commSchema';
 import './models/contactMessageSchema';
+import './models/dataDeletionRequestSchema';
 import './models/disciplineSchema';
 import './models/eventSchema';
 import './models/examSchema';
